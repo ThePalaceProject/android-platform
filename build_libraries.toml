@@ -515,6 +515,7 @@ xerial_sqlite            = { module = "org.xerial:sqlite-jdbc", version.ref = "s
 #------------------------------------------------------------------------
 # Various core libraries.
 
+commons_csv                    = { module = "org.apache.commons:commons-csv", version = "1.11.0" }
 commons_compress               = { module = "org.apache.commons:commons-compress", version = "1.23.0" }
 commons_io                     = { module = "commons-io:commons-io", version = "2.16.1" }
 glide_core                     = { module = "com.github.bumptech.glide:glide", version.ref = "glide" }
